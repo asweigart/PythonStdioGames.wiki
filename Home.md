@@ -22,3 +22,7 @@ See also: https://github.com/stdiogamejam/AboutSTDIOGameJam/wiki/Ideas
 * Lights Out (2d and 1d versions)
 * Abacus
 * Conway's Game of Life
+* Peg Solitaire games https://en.wikipedia.org/wiki/Peg_solitaire
+* Copy of the Fallout hacking minigame
+* State Capitals Quiz
+* Nicomachus https://www.atariarchives.org/basicgames/showpage.php?page=117
